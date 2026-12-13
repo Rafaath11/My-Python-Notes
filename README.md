@@ -1,2 +1,122 @@
-# My-Python-Notes
-Python Note taking. Important for references.
+# Python Notes
+
+A personal, growing reference for learning Python. Use this page to find topics, keep useful resources close at hand, and record what you learn in each study session.
+
+## Contents
+
+- [Getting started](#getting-started)
+- [Notes by topic](#notes-by-topic)
+- [Useful links](#useful-links)
+- [Study sessions](#study-sessions)
+- [Note template](#note-template)
+
+## Getting started
+
+Add notes under the topic that fits best. Give each note a specific title, keep examples runnable, and include links to sources when they help explain a concept.
+
+## Notes by topic
+
+### Notes index
+
+| Topic | What to keep here |
+| --- | --- |
+| [Python basics](#python-basics) | Syntax, variables, and built-in types |
+| [Control flow](#control-flow) | Conditions, loops, and pattern matching |
+| [Functions](#functions) | Parameters, return values, scope, and decorators |
+| [Collections](#collections) | Lists, tuples, dictionaries, sets, and comprehensions |
+| [Modules and packages](#modules-and-packages) | Imports, project structure, and package management |
+| [Files and errors](#files-and-errors) | File handling, exceptions, and context managers |
+| [Object-oriented Python](#object-oriented-python) | Classes, inheritance, and data classes |
+| [Testing and tools](#testing-and-tools) | Tests, debugging, style, and type hints |
+
+### Python basics
+
+Add notes about expressions, variables, strings, numbers, booleans, and type conversion.
+
+### Control flow
+
+Add notes about `if` statements, `for` and `while` loops, `match`, and `break`/`continue`.
+
+### Functions
+
+Add notes about defining and calling functions, arguments, return values, scope, and decorators.
+
+### Collections
+
+Add notes about lists, tuples, dictionaries, sets, and comprehensions.
+
+### Modules and packages
+
+Add notes about imports, virtual environments, installing packages, and organizing projects.
+
+### Files and errors
+
+Add notes about reading and writing files, `with` statements, exceptions, and custom errors.
+
+### Object-oriented Python
+
+Add notes about classes, instances, inheritance, properties, and data classes.
+
+### Testing and tools
+
+Add notes about writing tests, debugging, formatting, type hints, and command-line tools.
+
+## Useful links
+
+### Official Python resources
+
+- [Python documentation](https://docs.python.org/3/) — language and standard-library reference
+- [The Python tutorial](https://docs.python.org/3/tutorial/) — guided introduction to Python
+- [Python standard library](https://docs.python.org/3/library/) — built-in modules and functions
+- [Python glossary](https://docs.python.org/3/glossary.html) — definitions of common Python terms
+- [Python Enhancement Proposals (PEPs)](https://peps.python.org/) — language proposals and specifications
+
+### Style and project resources
+
+- [PEP 8](https://peps.python.org/pep-0008/) — Python style guide
+- [Packaging Python Projects](https://packaging.python.org/en/latest/tutorials/packaging-projects/) — guide to creating a package
+- [Python Package Index (PyPI)](https://pypi.org/) — discover Python packages
+
+## Study sessions
+
+Use this log to capture what you studied, what you practiced, and what you want to revisit. Add the newest session at the top.
+
+### Session log
+
+| Date | Topic | Notes or exercises | Follow-up |
+| --- | --- | --- | --- |
+| YYYY-MM-DD | Topic studied | Link to notes, exercise, or example | Question or next step |
+
+### Session template
+
+Copy this section when recording a session:
+
+#### YYYY-MM-DD — Session title
+
+- **Topics:** Add the topics covered.
+- **What I learned:** Summarize the main takeaways.
+- **Practice or examples:** Link to an exercise or example.
+- **Questions to revisit:** Note anything still unclear.
+- **Next step:** Record what to study next.
+
+## Note template
+
+Copy this template when adding a focused topic note:
+
+### Note title
+
+**Summary:** One or two sentences describing the concept.
+
+#### Key points
+
+- Add the main ideas.
+
+#### Example
+
+```python
+# Add a small, runnable example
+```
+
+#### References
+
+- [Resource title](https://example.com)
