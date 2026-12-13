@@ -20,6 +20,8 @@ A personal, growing reference for learning **Python**. I Use this repo to find t
 
 ## Getting started
 
+<img src="assets/Kaoruko.jpg" alt="Shouko Komi" width="300">
+
 Add notes under the topic that fits best. Give each note a specific title, keep examples runnable, and include links to sources when they help explain a concept.
 
 ## Notes by topic
@@ -102,6 +104,8 @@ Add notes about writing tests, debugging, formatting, type hints, and command-li
 
 ## Study sessions
 
+<img src="assets/Hiromi Higuruma.jpg" alt="Shouko Komi" width="300">
+
 Use this log to capture what you studied, what you practiced, and what you want to revisit. Add the newest session at the top.
 
 ### Session log
@@ -143,3 +147,5 @@ Copy this template when adding a focused topic note:
 #### References
 
 - [Resource title](https://example.com)
+
+![End](<assets/download%20(18).jpg>)
