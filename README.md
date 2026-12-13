@@ -1,6 +1,11 @@
 # Python Notes
 
-A personal, growing reference for learning Python. Use this page to find topics, keep useful resources close at hand, and record what you learn in each study session.
+<!-- ![shouko komi](assets/download%20(17).jpg) -->
+<!-- <img src="assets/Shouko%20Komi.jpg" alt="Shouko Komi" width="500"> -->
+
+![shouko komi](assets/Shouko%20Komi.jpg)
+
+A personal, growing reference for learning **Python**. I Use this repo to find topics, keep useful **resources** close at hand, and record what i've learn in each study session, For my future reference. Some topics are gone in detail, while some are kept brief. Update accordingly.
 
 ## Contents
 
@@ -9,6 +14,9 @@ A personal, growing reference for learning Python. Use this page to find topics,
 - [Useful links](#useful-links)
 - [Study sessions](#study-sessions)
 - [Note template](#note-template)
+- [Notes](https://github.com/Rafaath11/My-Python-Notes/tree/main/Notes)
+- [Python](https://github.com/Rafaath11/My-Python-Notes/tree/main/python)
+- [Assets](https://github.com/Rafaath11/My-Python-Notes/tree/main/assets)
 
 ## Getting started
 
@@ -18,16 +26,31 @@ Add notes under the topic that fits best. Give each note a specific title, keep 
 
 ### Notes index
 
-| Topic | What to keep here |
-| --- | --- |
-| [Python basics](#python-basics) | Syntax, variables, and built-in types |
-| [Control flow](#control-flow) | Conditions, loops, and pattern matching |
-| [Functions](#functions) | Parameters, return values, scope, and decorators |
-| [Collections](#collections) | Lists, tuples, dictionaries, sets, and comprehensions |
-| [Modules and packages](#modules-and-packages) | Imports, project structure, and package management |
-| [Files and errors](#files-and-errors) | File handling, exceptions, and context managers |
-| [Object-oriented Python](#object-oriented-python) | Classes, inheritance, and data classes |
-| [Testing and tools](#testing-and-tools) | Tests, debugging, style, and type hints |
+| Topic                                             | What to keep here                                                          |
+| ------------------------------------------------- | -------------------------------------------------------------------------- |
+| [Programming 101](#programming-101)               | Intro to programming — More on [Notion Notes](notion/PROGRAMMING%20101.md) |
+| [Python basics](#python-basics)                   | Syntax, variables, and built-in types                                      |
+| [Control flow](#control-flow)                     | Conditions, loops, and pattern matching                                    |
+| [Functions](#functions)                           | Parameters, return values, scope, and decorators                           |
+| [Collections](#collections)                       | Lists, tuples, dictionaries, sets, and comprehensions                      |
+| [Modules and packages](#modules-and-packages)     | Imports, project structure, and package management                         |
+| [Files and errors](#files-and-errors)             | File handling, exceptions, and context managers                            |
+| [Object-oriented Python](#object-oriented-python) | Classes, inheritance, and data classes                                     |
+| [Testing and tools](#testing-and-tools)           | Tests, debugging, style, and type hints                                    |
+
+## Notes
+
+### Programming 101
+
+programming is the process of preparing instructional program for a device.
+Attempting to get a computer to complete a specific task without making mistakes.
+
+- Imagine programming is like teaching my less intelligent friend to build a Lego set except he has lost the instructions manual, so he can only build based on my commands!
+- Remember my friend is far from competent on his own and so i must give him Exact instructions on how to build.
+  - If there is even one piece wrong the entire Lego set will be ruined.
+- Replace that friend with a computer that’s how programming is done and code is the language used to communicate.
+- Computers are very dumb we have build and trained to very smart. By programming data to respond to set of instructions. Actual functionality of a computer is how we manipulated to serve our needs!
+  > More About Programming in a seperate .md file Click here to [learn more](notion/PROGRAMMING%20101.md)
 
 ### Python basics
 
@@ -83,8 +106,8 @@ Use this log to capture what you studied, what you practiced, and what you want 
 
 ### Session log
 
-| Date | Topic | Notes or exercises | Follow-up |
-| --- | --- | --- | --- |
+| Date       | Topic         | Notes or exercises                  | Follow-up             |
+| ---------- | ------------- | ----------------------------------- | --------------------- |
 | YYYY-MM-DD | Topic studied | Link to notes, exercise, or example | Question or next step |
 
 ### Session template
