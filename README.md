@@ -106,21 +106,21 @@ Use this log to capture what you studied, what you practiced, and what you want 
 
 ### Session log
 
-| Date       | Topic         | Notes or exercises                  | Follow-up             |
-| ---------- | ------------- | ----------------------------------- | --------------------- |
-| YYYY-MM-DD | Topic studied | Link to notes, exercise, or example | Question or next step |
+| Date       | Topic                         | Notes or exercises                               | Follow-up                |
+| ---------- | ----------------------------- | ------------------------------------------------ | ------------------------ |
+| 2026-12-13 | Basics + Intro to programming | [programming Notes](notion/PROGRAMMING%20101.md) | Start python programming |
 
 ### Session template
 
 Copy this section when recording a session:
 
-#### YYYY-MM-DD — Session title
+#### 2026-12-13 — Session title
 
-- **Topics:** Add the topics covered.
-- **What I learned:** Summarize the main takeaways.
+- **Topics:** Introduction to Programming.
+- **What I learned:** How computers work and foundation of programming.
 - **Practice or examples:** Link to an exercise or example.
 - **Questions to revisit:** Note anything still unclear.
-- **Next step:** Record what to study next.
+- **Next step:** Start Python.
 
 ## Note template
 
