@@ -113,7 +113,7 @@ Use this log to capture what you studied, what you practiced, and what you want 
 | Date       | Topic                         | Notes or exercises                               | Follow-up                |
 | ---------- | ----------------------------- | ------------------------------------------------ | ------------------------ |
 | 2026-12-13 | Basics + Intro to programming | [programming Notes](notion/PROGRAMMING%20101.md) | Start python programming |
-| 2026-12-14 | Basics + Intro to programming | [programming Notes](notion/PROGRAMMING%20101.md) | Start python programming |
+| 2026-12-14 | Python Basics                 | [python Notes](Notes/basics.md)                  | Start exploring          |
 
 ### Session template
 
