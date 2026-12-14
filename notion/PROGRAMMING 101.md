@@ -2,7 +2,7 @@
 
 <aside>
 
-<img src="../assets/download (93).jpg" alt="Shouko Komi" width="300">
+<img src="../assets/download (93).jpg" alt="i forgot" width="300">
 
 🍜
 ALL PROGRAMMING IN A SINGLE FILE FROM SCRATCH ✈️ My personal notes!

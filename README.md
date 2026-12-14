@@ -22,7 +22,7 @@ A personal, growing reference for learning **Python**. I Use this repo to find t
 
 <img src="assets/Kaoruko.jpg" alt="Shouko Komi" width="300">
 
-Add notes under the topic that fits best. Give each note a specific title, keep examples runnable, and include links to sources when they help explain a concept.
+Python programming notes compiled from multiple resources. Most Notes are taken from the course that i have enrolled on udemy and free lectures on youtube. I need to be consistent in this learning curve.
 
 ## Notes by topic
 
@@ -104,7 +104,7 @@ Add notes about writing tests, debugging, formatting, type hints, and command-li
 
 ## Study sessions
 
-<img src="assets/Hiromi Higuruma.jpg" alt="Shouko Komi" width="300">
+<img src="assets/Hiromi Higuruma.jpg" alt="higuruma" width="300">
 
 Use this log to capture what you studied, what you practiced, and what you want to revisit. Add the newest session at the top.
 
@@ -113,6 +113,7 @@ Use this log to capture what you studied, what you practiced, and what you want 
 | Date       | Topic                         | Notes or exercises                               | Follow-up                |
 | ---------- | ----------------------------- | ------------------------------------------------ | ------------------------ |
 | 2026-12-13 | Basics + Intro to programming | [programming Notes](notion/PROGRAMMING%20101.md) | Start python programming |
+| 2026-12-14 | Basics + Intro to programming | [programming Notes](notion/PROGRAMMING%20101.md) | Start python programming |
 
 ### Session template
 
